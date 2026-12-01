@@ -52,4 +52,16 @@ $obj
 #endregion
 
 
+#region types of Arrays
+
+# ArrayList
+[System.Collections.ArrayList]$computerList = 'LON-DC1','LON-SVR1','LON-CL1'
+
+#Generic list
+$a = [System.Collections.Generic.List[string]]::new()
+
+# standard array
+$a = @(1, 2, 3)
+
+#Requires -modules activedirectory -version 5 -runasadministrator
 
